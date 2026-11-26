@@ -8,7 +8,7 @@ domain_name = "ashokpaiops.online"
 
 # Optional. Unset = Terraform looks up this machine's public IP (checkip.amazonaws.com)
 # on every plan/apply and allows <ip>/32. Set it only to pin a fixed CIDR:
-# admin_cidr = "203.0.113.10/32"
+# admin_cidr = "106.192.18.150/32"
 
 # Extra CIDRs that may scrape the exporter ports (admin_cidr and the VPC are
 # always allowed). E.g. a Prometheus server outside this VPC: ["198.51.100.7/32"]
