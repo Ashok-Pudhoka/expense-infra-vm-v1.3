@@ -4,7 +4,7 @@
 #   expense.<domain>                         -> ALB (the app)
 #   frontend.<domain>, backend.<domain>,
 #   mysql.<domain>                           -> private IPs (VM-to-VM traffic)
-domain_name = "joindevops.online"
+domain_name = "ashokpaiops.online"
 
 # Optional. Unset = Terraform looks up this machine's public IP (checkip.amazonaws.com)
 # on every plan/apply and allows <ip>/32. Set it only to pin a fixed CIDR:
